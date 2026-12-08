@@ -1,73 +1,13 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v6.svg">
-  <img src="assets/banner-light-v6.svg" alt="Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: 6 major features shipped end to end at 20robots; at Perdoo, 56 customers adopted the import wizard, 700+ pull requests reviewed and 32 vulnerabilities fixed for SOC 2." width="100%">
-</picture>
+<div align="center">
+<img src="./assets/panels/header-1.svg" alt="Bogdan Stănescu, Full Stack Engineer building B2B SaaS in Cluj-Napoca, Romania. Timeline: B.Sc. from 2015, M.Sc. from 2018, 20robots from 2021, Perdoo from 2024 to today." width="100%" align="top">
+<a href="https://www.linkedin.com/in/bogdanstanescu/"><img src="./assets/panels/link-linkedin-1.svg" alt="LinkedIn: linkedin.com/in/bogdanstanescu" width="50%" align="top"></a><a href="mailto:bogdan.stanescu96@gmail.com"><img src="./assets/panels/link-email-1.svg" alt="Email: bogdan.stanescu96@gmail.com" width="50%" align="top"></a>
+<img src="./assets/panels/impact-1.svg" alt="Impact at Perdoo: 56 customers adopted the self-serve import wizard I built; 32 vulnerabilities fixed on the way to SOC 2; 700+ pull requests reviewed in a team of three; Microsoft Teams app setup cut from 12 steps to 4." width="100%" align="top">
+<img src="./assets/panels/experience-1.svg" alt="Experience" width="100%" align="top">
+<a href="https://www.perdoo.com"><img src="./assets/panels/job-perdoo-1.svg" alt="Perdoo, Full Stack Engineer, Aug 2024 – Present. Strategy execution platform used by companies in 70+ countries. Built the self-serve goal import wizard. Resolved SOC 2 vulnerability and penetration-test findings. Added custom goal frameworks: 4DX, OGSM, EOS. Removed 13,000+ lines of legacy code." width="50%" align="top"></a><a href="https://mapers.tech"><img src="./assets/panels/job-20robots-1.svg" alt="20robots, Full Stack Engineer, Jun 2021 – Apr 2024. Early engineer on MAPERS, a performance management platform. Took the product from first code to beta launch. Shipped 6 major features end to end. Helped build the Chakra UI component library. Wrote Cypress and Cucumber end-to-end tests." width="50%" align="top"></a>
+<img src="./assets/panels/activity-1.svg" alt="Activity: my GitHub contribution calendar for the last year drawn as a 3D city. 1,054 contributions, 211 active days, a 10-day longest streak, and 18 contributions on the busiest day." width="100%" align="top">
+<img src="./assets/panels/education-1.svg" alt="Education: Master&#x27;s degree in Business and Computer Science, Babeș-Bolyai University, 2018 to 2020, graduated with a 9.9/10 grade and a merit-based scholarship. Bachelor&#x27;s degree in Business and Computer Science, Babeș-Bolyai University, 2015 to 2018. Certification: CIW JavaScript Specialist, exam 1D0-735, credential ID CIW00434438, February 2023." width="100%" align="top">
+<img src="./assets/panels/stack-1.svg" alt="Stack. Front end: Next.js, React, TypeScript, Tailwind, shadcn/ui, Storybook. Back end: Node.js, NestJS, Python, Django, GraphQL, tRPC. Data: PostgreSQL, Prisma. Testing: Playwright, Cypress, pytest, Cucumber. AI tools: Claude Code, Cursor." width="100%" align="top">
+<a href="https://rick-and-morty-two-amber.vercel.app"><img src="./assets/panels/project-1.svg" alt="Side project: Rick &amp; Morty Explorer. Browse the show&#x27;s characters, episodes and locations, and follow the links between them. Built with Next.js, Apollo GraphQL, Vitest and GitHub Actions. Opens the live demo." width="100%" align="top"></a>
+</div>
 
-Hi, I'm Bogdan 👋 I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I work across the whole stack: React and Next.js on the front end, Node.js and Python on the back end, PostgreSQL underneath. Claude Code and Cursor are part of my daily workflow, and I work in English and Romanian.
-
-If you'd like to talk, reach me on **[LinkedIn](https://www.linkedin.com/in/bogdanstanescu/)** or at **[bogdan.stanescu96@gmail.com](mailto:bogdan.stanescu96@gmail.com)**.
-
-## Experience
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-perdoo-dark-v10.svg">
-  <img src="assets/job-perdoo-light-v10.svg" alt="Perdoo, Full Stack Engineer, Aug 2024 – Present" width="560">
-</picture>
-
-[Perdoo](https://www.perdoo.com) is a strategy execution platform used by companies in 70+ countries.
-
-- **56 customers** adopted the self-serve goal import wizard I built. It replaced the custom import script engineers used to write for every new customer.
-- **32 dependency vulnerabilities** fixed (3 critical, 15 high), plus 4 penetration-test findings, on the way to SOC 2 compliance.
-- **12 steps to 4** to set up the Microsoft Teams app, with a self-installable package that embeds Perdoo.
-- **700+ pull requests** reviewed in a team of three.
-- Support for custom goal frameworks such as 4DX, OGSM, EOS and SMART, so each company can use its own terminology.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-20robots-dark-v10.svg">
-  <img src="assets/job-20robots-light-v10.svg" alt="20robots, Full Stack Engineer, Jun 2021 – Apr 2024" width="560">
-</picture>
-
-Joined as an early engineer on [MAPERS](https://mapers.tech), a performance management platform, and helped take it from initial development to beta launch.
-
-- **6 major features** shipped end to end: 360° feedback, real-time feedback, evaluations, SMART objectives, 1:1 talking points and user profiles.
-- Helped build a shared Chakra UI component library, documented and previewed in Storybook.
-- Covered the critical user journeys with Cypress and Cucumber end-to-end tests.
-
-## Education
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-masters-dark-v10.svg">
-  <img src="assets/job-masters-light-v10.svg" alt="Master's degree in Business and Computer Science, Babeș-Bolyai University, 2018 – 2020" width="560">
-</picture>
-
-- Graduated with a **9.9/10** grade and a merit-based scholarship.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-bachelors-dark-v10.svg">
-  <img src="assets/job-bachelors-light-v10.svg" alt="Bachelor's degree in Business and Computer Science, Babeș-Bolyai University, 2015 – 2018" width="560">
-</picture>
-
-## Certification
-
-- **CIW JavaScript Specialist** (1D0-735), February 2023. Credential ID CIW00434438.
-
-## Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark-v5.svg">
-  <img src="assets/stack-light-v5.svg" alt="Next.js, React, TypeScript, GraphQL, Tailwind, Node.js, NestJS, Python, Django, PostgreSQL, Prisma, Cypress" width="100%">
-</picture>
-
-## Side projects
-
-<a href="https://rick-and-morty-two-amber.vercel.app"><img src="https://raw.githubusercontent.com/BogdanStanescu/rick-and-morty/main/docs/characters.png" alt="Rick &amp; Morty Explorer: a grid of character cards" width="380" align="right"></a>
-
-**[Rick & Morty Explorer](https://github.com/BogdanStanescu/rick-and-morty)**
-
-Browse every character, episode and location from the show, and follow the links between them: a character's page lists their episodes, and each episode lists its cast.
-
-Next.js 14, Apollo GraphQL and Chakra UI, with page tests in Vitest and a GitHub Actions pipeline that lints, tests and builds every push.
-
-[Open the live demo](https://rick-and-morty-two-amber.vercel.app) · [Read the code](https://github.com/BogdanStanescu/rick-and-morty)
-
-<br clear="right">
+<p align="center"><sub>Full Stack Engineer in Cluj-Napoca, Romania, building B2B SaaS with TypeScript, React, Node.js and Python. Reach me on <a href="https://www.linkedin.com/in/bogdanstanescu/">LinkedIn</a> or at <a href="mailto:bogdan.stanescu96@gmail.com">bogdan.stanescu96@gmail.com</a>. Source for the side project: <a href="https://github.com/BogdanStanescu/rick-and-morty">rick-and-morty</a>.</sub></p>
