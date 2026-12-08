@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: 6 major features shipped end to end at 20robots; at Perdoo, 56 customers adopted his import wizard, 700+ pull requests reviewed and 32 vulnerabilities fixed for SOC 2." width="100%">
+  <img src="assets/banner-light.svg" alt="Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: 6 major features shipped end to end at 20robots; at Perdoo, 56 customers adopted the import wizard, 700+ pull requests reviewed and 32 vulnerabilities fixed for SOC 2." width="100%">
 </picture>
 
 I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I work across the whole stack: React and Next.js on the front end, Node.js and Python on the back end, PostgreSQL underneath. AI-assisted development is part of how I work every day.
