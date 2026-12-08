@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-labelledby="title">
-  <title id="title">Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: at 20robots from June 2021, 6 major features shipped end to end; at Perdoo from August 2024, 56 customers adopted his import wizard, 700+ pull requests reviewed and 160 backend tests added.</title>
+  <title id="title">Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: at 20robots from June 2021, 6 major features shipped end to end; at Perdoo from August 2024, 56 customers adopted his import wizard, 700+ pull requests reviewed and 32 vulnerabilities fixed for SOC 2.</title>
   <style>
     .draw { stroke-dasharray: 1; animation: draw 0.9s ease-out backwards; }
     .reveal { animation: reveal 0.5s ease-out backwards; }
@@ -45,7 +45,7 @@
     <circle cx="802.0" cy="202" r="5" fill="#0d1117" stroke="#ef7dbf" stroke-width="3"/>
     <circle cx="838.0" cy="202" r="5" fill="#0d1117" stroke="#ef7dbf" stroke-width="3"/>
     <circle cx="910" cy="262" r="7" fill="#ef7dbf"/>
-    <text x="820.0" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ef7dbf">160</text>
-    <text x="820.0" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#f0f6fc">backend tests added</text>
+    <text x="820.0" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ef7dbf">32</text>
+    <text x="820.0" y="188" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#f0f6fc">vulnerabilities fixed for SOC 2</text>
   </g>
 </svg>
