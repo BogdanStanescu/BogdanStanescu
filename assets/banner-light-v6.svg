@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="title">
+  <title id="title">Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: 6 major features shipped end to end at 20robots; at Perdoo, 56 customers adopted the import wizard, 700+ pull requests reviewed and 32 vulnerabilities fixed for SOC 2.</title>
+  <style>
+    .draw { stroke-dasharray: 1; animation: draw 0.6s ease-out backwards; }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .draw { animation: none; } }
+  </style>
+  <text x="36" y="62" font-family="Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif" font-size="54" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Bogdan Stănescu</text>
+  <text x="38" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="23" fill="#59636e">Full Stack Engineer in Cluj-Napoca, Romania</text>
+  <line x1="40" y1="284" x2="972" y2="284" stroke="#afb8c1" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="40" cy="284" r="8" fill="#ffffff" stroke="#afb8c1" stroke-width="4"/>
+  <text x="38" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#59636e">20robots, 2021</text>
+  <circle cx="440" cy="284" r="8" fill="#ffffff" stroke="#afb8c1" stroke-width="4"/>
+  <text x="438" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#59636e">Perdoo, 2024</text>
+  <circle cx="972" cy="284" r="10" fill="#1f2328"/>
+  <text x="980" y="318" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2328">today</text>
+  <path class="draw" pathLength="1" d="M 110 284 C 142 284 132 236 164 236 L 276 236 C 308 236 298 284 330 284" stroke="#0b87a1" stroke-width="5" stroke-linecap="round" fill="none" style="animation-delay: 0.10s"/>
+  <circle cx="192.0" cy="236" r="6" fill="#ffffff" stroke="#0b87a1" stroke-width="4"/>
+  <circle cx="248.0" cy="236" r="6" fill="#ffffff" stroke="#0b87a1" stroke-width="4"/>
+  <circle cx="330" cy="284" r="9" fill="#0b87a1"/>
+  <text x="220.0" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#0b87a1">6</text>
+  <text x="220.0" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328">major features</text>
+  <text x="220.0" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328">shipped end to end</text>
+  <path class="draw" pathLength="1" d="M 458 284 C 490 284 480 236 512 236 L 558 236 C 590 236 580 284 612 284" stroke="#3d6fe3" stroke-width="5" stroke-linecap="round" fill="none" style="animation-delay: 0.25s"/>
+  <circle cx="523.5" cy="236" r="6" fill="#ffffff" stroke="#3d6fe3" stroke-width="4"/>
+  <circle cx="546.5" cy="236" r="6" fill="#ffffff" stroke="#3d6fe3" stroke-width="4"/>
+  <circle cx="612" cy="284" r="9" fill="#3d6fe3"/>
+  <text x="535.0" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#3d6fe3">56</text>
+  <text x="535.0" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328">customers adopted</text>
+  <text x="535.0" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328">the import wizard</text>
+  <path class="draw" pathLength="1" d="M 628 284 C 660 284 650 236 682 236 L 728 236 C 760 236 750 284 782 284" stroke="#7a52d9" stroke-width="5" stroke-linecap="round" fill="none" style="animation-delay: 0.40s"/>
+  <circle cx="693.5" cy="236" r="6" fill="#ffffff" stroke="#7a52d9" stroke-width="4"/>
+  <circle cx="716.5" cy="236" r="6" fill="#ffffff" stroke="#7a52d9" stroke-width="4"/>
+  <circle cx="782" cy="284" r="9" fill="#7a52d9"/>
+  <text x="705.0" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#7a52d9">700+</text>
+  <text x="705.0" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328">pull requests</text>
+  <text x="705.0" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328">reviewed</text>
+  <path class="draw" pathLength="1" d="M 798 284 C 830 284 820 236 852 236 L 898 236 C 930 236 920 284 952 284" stroke="#c03f8f" stroke-width="5" stroke-linecap="round" fill="none" style="animation-delay: 0.55s"/>
+  <circle cx="863.5" cy="236" r="6" fill="#ffffff" stroke="#c03f8f" stroke-width="4"/>
+  <circle cx="886.5" cy="236" r="6" fill="#ffffff" stroke="#c03f8f" stroke-width="4"/>
+  <circle cx="952" cy="284" r="9" fill="#c03f8f"/>
+  <text x="875.0" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#c03f8f">32</text>
+  <text x="875.0" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328">vulnerabilities</text>
+  <text x="875.0" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328">fixed for SOC 2</text>
+</svg>

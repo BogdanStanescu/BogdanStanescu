@@ -1,15 +1,17 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v5.svg">
-  <img src="assets/banner-light-v5.svg" alt="Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: 6 major features shipped end to end at 20robots; at Perdoo, 56 customers adopted the import wizard, 700+ pull requests reviewed and 32 vulnerabilities fixed for SOC 2." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v6.svg">
+  <img src="assets/banner-light-v6.svg" alt="Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: 6 major features shipped end to end at 20robots; at Perdoo, 56 customers adopted the import wizard, 700+ pull requests reviewed and 32 vulnerabilities fixed for SOC 2." width="100%">
 </picture>
+
+<p><a href="https://www.linkedin.com/in/bogdanstanescu/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:bogdan.stanescu96@gmail.com">bogdan.stanescu96@gmail.com</a></p>
 
 I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I work across the whole stack: React and Next.js on the front end, Node.js and Python on the back end, PostgreSQL underneath. Claude Code and Cursor are part of my daily workflow, and I work in English and Romanian.
 
-### Experience
+## Experience
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-perdoo-dark-v5.svg">
-  <img src="assets/job-perdoo-light-v5.svg" alt="Perdoo, Full Stack Engineer, August 2024 to now" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/job-perdoo-dark-v6.svg">
+  <img src="assets/job-perdoo-light-v6.svg" alt="Perdoo, Full Stack Engineer, August 2024 to now" width="560">
 </picture>
 
 [Perdoo](https://www.perdoo.com) is a strategy execution platform used by companies in 70+ countries.
@@ -21,35 +23,42 @@ I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I
 - Support for custom goal frameworks such as 4DX, OGSM, EOS and SMART, so each company can use its own terminology.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-20robots-dark-v5.svg">
-  <img src="assets/job-20robots-light-v5.svg" alt="20robots, Full Stack Engineer, June 2021 to April 2024" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/job-20robots-dark-v6.svg">
+  <img src="assets/job-20robots-light-v6.svg" alt="20robots, Full Stack Engineer, June 2021 to April 2024" width="560">
 </picture>
 
-Joined as an early engineer on MAPERS, a performance management platform, and helped take it from initial development to beta launch.
+Joined as an early engineer on [MAPERS](https://mapers.tech), a performance management platform, and helped take it from initial development to beta launch.
 
 - **6 major features** shipped end to end: 360° feedback, real-time feedback, evaluations, SMART objectives, 1:1 talking points and user profiles.
 - Helped build a shared Chakra UI component library, documented and previewed in Storybook.
 - Covered the critical user journeys with Cypress and Cucumber end-to-end tests.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-university-dark-v5.svg">
-  <img src="assets/job-university-light-v5.svg" alt="Babeș-Bolyai University, B.Sc. and M.Sc. in Business and Computer Science, 2015 to 2020" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/job-university-dark-v6.svg">
+  <img src="assets/job-university-light-v6.svg" alt="Babeș-Bolyai University, B.Sc. and M.Sc. in Business and Computer Science, 2015 to 2020" width="560">
 </picture>
 
 - **9.9/10** M.Sc. grade, with a merit-based scholarship.
 
-#### Certification
+### Certification
 
 - CIW JavaScript Specialist (1D0-735), February 2023.
 
-### Stack
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BogdanStanescu/BogdanStanescu/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/BogdanStanescu/BogdanStanescu/output/github-snake.svg" alt="An animated snake moving across my GitHub contribution graph" width="100%">
+</picture>
+
+## Stack
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark-v5.svg">
   <img src="assets/stack-light-v5.svg" alt="Next.js, React, TypeScript, GraphQL, Tailwind, Node.js, NestJS, Python, Django, PostgreSQL, Prisma, Cypress" width="100%">
 </picture>
 
-### Side projects
+## Side projects
 
 <a href="https://rick-and-morty-two-amber.vercel.app"><img src="https://raw.githubusercontent.com/BogdanStanescu/rick-and-morty/main/docs/characters.png" alt="Rick &amp; Morty Explorer: a grid of character cards" width="380" align="right"></a>
 
@@ -62,7 +71,3 @@ Next.js 14, Apollo GraphQL and Chakra UI, with page tests in Vitest and a GitHub
 [Open the live demo](https://rick-and-morty-two-amber.vercel.app) · [Read the code](https://github.com/BogdanStanescu/rick-and-morty)
 
 <br clear="right">
-
-### Say hello
-
-Message me on [LinkedIn](https://www.linkedin.com/in/bogdanstanescu/) or email [bogdan.stanescu96@gmail.com](mailto:bogdan.stanescu96@gmail.com).
