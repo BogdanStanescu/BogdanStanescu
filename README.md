@@ -10,8 +10,8 @@ I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I
 ## Experience
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-perdoo-dark-v7.svg">
-  <img src="assets/job-perdoo-light-v7.svg" alt="Perdoo, Full Stack Engineer, Aug 2024 – Present" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/job-perdoo-dark-v8.svg">
+  <img src="assets/job-perdoo-light-v8.svg" alt="Perdoo, Full Stack Engineer, Aug 2024 – Present" width="560">
 </picture>
 
 [Perdoo](https://www.perdoo.com) is a strategy execution platform used by companies in 70+ countries.
@@ -23,8 +23,8 @@ I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I
 - Support for custom goal frameworks such as 4DX, OGSM, EOS and SMART, so each company can use its own terminology.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-20robots-dark-v7.svg">
-  <img src="assets/job-20robots-light-v7.svg" alt="20robots, Full Stack Engineer, Jun 2021 – Apr 2024" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/job-20robots-dark-v8.svg">
+  <img src="assets/job-20robots-light-v8.svg" alt="20robots, Full Stack Engineer, Jun 2021 – Apr 2024" width="560">
 </picture>
 
 Joined as an early engineer on [MAPERS](https://mapers.tech), a performance management platform, and helped take it from initial development to beta launch.
@@ -34,8 +34,8 @@ Joined as an early engineer on [MAPERS](https://mapers.tech), a performance mana
 - Covered the critical user journeys with Cypress and Cucumber end-to-end tests.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/job-university-dark-v7.svg">
-  <img src="assets/job-university-light-v7.svg" alt="Babeș-Bolyai University, Business and Computer Science, 2015 – 2020" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/job-university-dark-v8.svg">
+  <img src="assets/job-university-light-v8.svg" alt="Babeș-Bolyai University, Business and Computer Science, 2015 – 2020" width="560">
 </picture>
 
 - **Master's degree**, 2018 – 2020: graduated with a 9.9/10 grade and a merit-based scholarship.
