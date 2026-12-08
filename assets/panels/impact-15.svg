@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" width="840" height="232" role="img" aria-label="Impact: delivered MAPERS to its first clients at 20robots, including Syncro Soft; at Perdoo, 56 customers adopted the self-serve import wizard, 32 vulnerabilities fixed on the way to SOC 2, and 700+ pull requests reviewed in a team of three.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" width="840" height="232" role="img" aria-label="Impact: delivered MAPERS to its first clients at 20robots; at Perdoo, 56 customers adopted the self-serve import wizard, 32 vulnerabilities fixed on the way to SOC 2, and 700+ pull requests reviewed in a team of three.">
 <defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1c222b"/></pattern></defs>
 <style>
 .rise { animation: rise 0.6s ease-out backwards; }
