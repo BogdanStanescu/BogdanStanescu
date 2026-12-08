@@ -9,7 +9,7 @@ I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
-  <img src="assets/experience-light.svg" alt="Work experience timeline. Perdoo, Full Stack Engineer, August 2024 to now. 20robots, Full Stack Engineer, June 2021 to April 2024. Babeș-Bolyai University, B.Sc. and M.Sc. in Business and Computer Science, 2015 to 2020. The same details follow as text." width="100%">
+  <img src="assets/experience-light.svg" alt="Work experience timeline. Perdoo, Full Stack Engineer, August 2024 to now. 20robots, Full Stack Engineer, June 2021 to April 2024. Babeș-Bolyai University, B.Sc. and M.Sc. in Business and Computer Science, 2015 to 2020. The same details follow as text." width="760">
 </picture>
 
 <details>
@@ -43,8 +43,8 @@ I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cgraphql%2Ctailwind%2Cnodejs%2Cnestjs%2Cpython%2Cdjango%2Cpostgres%2Cprisma%2Ccypress&theme=dark">
-  <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cgraphql%2Ctailwind%2Cnodejs%2Cnestjs%2Cpython%2Cdjango%2Cpostgres%2Cprisma%2Ccypress&theme=light" alt="Next.js, React, TypeScript, GraphQL, Tailwind, Node.js, NestJS, Python, Django, PostgreSQL, Prisma, Cypress" height="44">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Next.js, React, TypeScript, GraphQL, Tailwind, Node.js, NestJS, Python, Django, PostgreSQL, Prisma, Cypress" width="100%">
 </picture>
 
 ### Side projects
