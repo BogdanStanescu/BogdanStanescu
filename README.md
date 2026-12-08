@@ -3,9 +3,9 @@
   <img src="assets/banner-light-v6.svg" alt="Bogdan Stănescu, Full Stack Engineer in Cluj-Napoca, Romania. A git history of his work: 6 major features shipped end to end at 20robots; at Perdoo, 56 customers adopted the import wizard, 700+ pull requests reviewed and 32 vulnerabilities fixed for SOC 2." width="100%">
 </picture>
 
-<p><a href="https://www.linkedin.com/in/bogdanstanescu/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:bogdan.stanescu96@gmail.com">bogdan.stanescu96@gmail.com</a></p>
+Hi, I'm Bogdan 👋 I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I work across the whole stack: React and Next.js on the front end, Node.js and Python on the back end, PostgreSQL underneath. Claude Code and Cursor are part of my daily workflow, and I work in English and Romanian.
 
-I've spent the last 5+ years building B2B SaaS products, mostly in TypeScript. I work across the whole stack: React and Next.js on the front end, Node.js and Python on the back end, PostgreSQL underneath. Claude Code and Cursor are part of my daily workflow, and I work in English and Romanian.
+If you'd like to talk, reach me on **[LinkedIn](https://www.linkedin.com/in/bogdanstanescu/)** or at **[bogdan.stanescu96@gmail.com](mailto:bogdan.stanescu96@gmail.com)**.
 
 ## Experience
 
