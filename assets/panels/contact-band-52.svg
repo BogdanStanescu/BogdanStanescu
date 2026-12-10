@@ -6,7 +6,13 @@
 @keyframes rise { from { opacity: 0.2; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+/* The site header button's pulse: a ring of the button's colour grows 10px
+   out from its edge while fading from 55% to nothing. */
+.pulse-ring { fill: none; stroke: #8b9cff; stroke-width: 0; stroke-opacity: 0; animation: pulse-ring 2.4s ease-out infinite; }
+@keyframes pulse-ring { 0% { stroke-width: 0; stroke-opacity: 0.55; } 70%, 100% { stroke-width: 20px; stroke-opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .pulse-ring { animation: none; } }
 </style>
 <rect width="840" height="112" fill="#0d1117"/><rect width="840" height="112" fill="url(#dots)"/><line x1="12.5" y1="0" x2="12.5" y2="112" stroke="#2a313c"/><line x1="827.5" y1="0" x2="827.5" y2="112" stroke="#2a313c"/>
-<g class="rise"><rect x="40.5" y="8.5" width="759" height="92" rx="12" fill="#151b23" stroke="#2a313c"/><text x="68" y="62" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3" letter-spacing="-0.22">Working on a B2B SaaS product? Let&#x27;s get in touch.</text><rect x="620.4" y="32.5" width="151.6" height="44" rx="10" fill="#8b9cff"/><g transform="translate(640.4 46.5) scale(0.6667)" fill="none" stroke="#0d1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></g><text x="664.4" y="60" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0d1117">Get in touch</text></g>
+<g class="rise"><rect x="40.5" y="8.5" width="759" height="92" rx="12" fill="#151b23" stroke="#2a313c"/><text x="68" y="62" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3" letter-spacing="-0.22">Working on a B2B SaaS product? Let&#x27;s get in touch.</text><rect class="pulse-ring" x="620.4" y="32.5" width="151.6" height="44" rx="10"/><rect x="620.4" y="32.5" width="151.6" height="44" rx="10" fill="#8b9cff"/><g transform="translate(640.4 46.5) scale(0.6667)" fill="none" stroke="#0d1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></g><text x="664.4" y="60" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0d1117">Get in touch</text></g>
 </svg>
