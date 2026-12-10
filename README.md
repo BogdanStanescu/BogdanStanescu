@@ -31,5 +31,5 @@
 <img src="./assets/panels/language-english-44.svg" alt="English: Advanced (C1), professional working proficiency." width="50%" align="top"><img src="./assets/panels/language-romanian-44.svg" alt="Romanian: Native." width="50%" align="top">
 <img src="./assets/panels/contact-48.svg" alt="Working on a B2B SaaS product? Let&#x27;s get in touch. I&#x27;m available now for a senior full stack role, remote in EU time zones." width="100%" align="top">
 <a href="https://www.linkedin.com/in/bogdanstanescu/"><img src="./assets/panels/link-linkedin-contact-48.svg" alt="LinkedIn: linkedin.com/in/bogdanstanescu" width="50%" align="top"></a><a href="https://bogdanstanescu.com/#contact"><img src="./assets/panels/link-form-48.svg" alt="or send me a message: the contact form on bogdanstanescu.com" width="50%" align="top"></a>
-<a href="https://www.linkedin.com/in/bogdanstanescu/"><img src="./assets/panels/footer-44.svg" alt="Crafted with love by Bogdan Stanescu. Opens LinkedIn." width="100%" align="top"></a>
+<a href="https://bogdanstanescu.com"><img src="./assets/panels/footer-45.svg" alt="Crafted with love by Bogdan Stanescu. Opens bogdanstanescu.com." width="100%" align="top"></a>
 </div>
