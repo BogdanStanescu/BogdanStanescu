@@ -32,5 +32,5 @@
 <img src="./assets/panels/language-english-44.svg" alt="English: Advanced (C1), professional working proficiency." width="50%" align="top"><img src="./assets/panels/language-romanian-44.svg" alt="Romanian: Native." width="50%" align="top">
 <img src="./assets/panels/contact-card-top-50.svg" alt="Working on a B2B SaaS product? Let&#x27;s get in touch. Bogdan Stanescu, Full Stack Engineer. Start: immediately. Remote: EU and US time zones. Contract: B2B. English: C1." width="100%" align="top">
 <a href="https://cal.com/bogdanstanescu/intro"><img src="./assets/panels/contact-card-call-50.svg" alt="Book a 30-min call: opens Cal.com" width="35.71%" align="top"></a><a href="https://www.linkedin.com/in/bogdanstanescu/"><img src="./assets/panels/contact-card-linkedin-50.svg" alt="LinkedIn: linkedin.com/in/bogdanstanescu" width="28.58%" align="top"></a><a href="https://bogdanstanescu.com/#contact"><img src="./assets/panels/contact-card-message-50.svg" alt="Send a message: opens the contact form on bogdanstanescu.com" width="35.71%" align="top"></a>
-<a href="https://bogdanstanescu.com"><img src="./assets/panels/footer-45.svg" alt="Crafted with love by Bogdan Stanescu. Opens bogdanstanescu.com." width="100%" align="top"></a>
+<img src="./assets/panels/frame-bottom-46.svg" alt="" width="100%" align="top">
 </div>
